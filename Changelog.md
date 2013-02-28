@@ -13,5 +13,7 @@
 * New PASS_THROUGH Algorithm which does "nothing". All accesses are directly mapped to the underlying I/O library
 * Support "performance" counters to measure cache hits/misses
 * Renamed Fortran "include" file to asagi.f90. See examples how the file can be added to a Fortran project.
+* The netCDF-cxx library is no longer required. ASAGI directly calls the C functions now.
+* Changed the interface from char to unsigned char.
 * Refactoring
 * Minor Bugfixes (e.g. Problems with numeric precision, Blocks in the Large-Grid-algorithm could end up slightly shifted)
