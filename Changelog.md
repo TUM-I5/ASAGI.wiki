@@ -3,6 +3,7 @@
 ## Changes between 0.3 and 0.4
 
 * Fix for some combinations of MPI/netCDF (Thanks to Dmitry N. Mikushin)
+* Improved debug message outputs
 
 ## Changes between 0.2 and 0.3
 
