@@ -2,6 +2,7 @@
 
 ## Changes between 0.3 and 0.4
 
+* Allow building static and shared library in the same directory
 * Fix for some combinations of MPI/netCDF (Thanks to Dmitry N. Mikushin)
 * Improved debug message outputs
 
