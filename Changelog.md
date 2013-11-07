@@ -4,6 +4,7 @@
 
 * Allow building static and shared library in the same directory
 * Fix for some combinations of MPI/netCDF (Thanks to Dmitry N. Mikushin)
+* Added function to get delta of coordinates
 * Improved debug message outputs
 
 ## Changes between 0.2 and 0.3
