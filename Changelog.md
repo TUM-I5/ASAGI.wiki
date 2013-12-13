@@ -6,6 +6,7 @@
 * Fix for some combinations of MPI/netCDF (Thanks to Dmitry N. Mikushin)
 * Added function to get delta of coordinates
 * Improved debug message outputs
+* Changed license to LGPL
 
 ## Changes between 0.2 and 0.3
 
