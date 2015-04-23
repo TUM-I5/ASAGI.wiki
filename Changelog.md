@@ -7,6 +7,8 @@
 * Added function to get delta of coordinates
 * Improved debug message outputs
 * Changed license to LGPL
+* Use git submodules
+* Added Travis builds
 
 ## Changes between 0.2 and 0.3
 
