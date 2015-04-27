@@ -1,5 +1,12 @@
 # Changelog
 
+## Changes between 0.4 and 0.5
+
+* New public API
+* Supports an arbitrary number of dimensions
+* Support for NUMA
+* Use Fortran dimension ordering internally but simulate C ordering in public API
+
 ## Changes between 0.3 and 0.4
 
 * Allow building static and shared library in the same directory
