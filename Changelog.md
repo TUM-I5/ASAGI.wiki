@@ -1,5 +1,12 @@
 # Changelog
 
+## Changes between 0.5 and 1.0
+
+* Remove deprecated MPI calls
+* Use MPI-3 functions for MPI mutexes
+* Add optional communication thread
+* Bug fixes
+
 ## Changes between 0.4 and 0.5
 
 * New public API
